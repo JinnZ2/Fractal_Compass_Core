@@ -78,6 +78,10 @@ Verified for coherence by nobody.
 Owner-authored material in this repository is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). Configured or later-added third-party material keeps its own terms; see [LICENSE_HISTORY.md](LICENSE_HISTORY.md) for the retained MIT history and provenance exceptions.
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
